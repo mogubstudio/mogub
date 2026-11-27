@@ -10,7 +10,7 @@
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
 
-👉 **[Avísame cuando salga](https://mogub.app/proximamente)** · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
+👉 **[Instalar Mogub gratis](https://mogub.app/instalar)** — un comando en PowerShell · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
 
 ## Qué puedes hacer
 
@@ -27,8 +27,8 @@
 
 ## Empezar en 3 pasos
 
-1. [Apúntate](https://mogub.app/proximamente): la versión instalable llega muy pronto.
-2. Doble clic en `MOGUB.bat`: se abre en tu navegador.
+1. Abre PowerShell y pega `irm https://mogub.app/instalar.ps1 | iex`.
+2. Mogub arranca solo y se abre en tu navegador.
 3. El doctor `>_` instala lo que falte. ¡A crear!
 
 ## Planes
