@@ -1,6 +1,10 @@
-<p align="center"><img src="portada.png" alt="Mogub · Toda tu IA, en tu equipo" width="820"></p>
-
-<p align="center"><img src="orbe.webp" width="160" alt="Orbe de Mogub"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-oscuro.webp">
+    <source media="(prefers-color-scheme: light)" srcset="banner-claro.webp">
+    <img src="banner-oscuro.webp" width="720" alt="MOGUB · Toda tu IA, en tu equipo.">
+  </picture>
+</p>
 
 # Mogub — tu estudio de IA local
 
