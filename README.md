@@ -6,6 +6,12 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://mogub.app/instalar"><img alt="Instalar gratis" src="https://img.shields.io/badge/Instalar-gratis-8b6cff?style=for-the-badge"></a>
+  <a href="https://www.npmjs.com/package/@mogub/mcp"><img alt="npm @mogub/mcp" src="https://img.shields.io/npm/v/%40mogub%2Fmcp?style=for-the-badge&logo=npm&label=npm&color=cb3837"></a>
+  <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="Servidor MCP" src="https://img.shields.io/badge/MCP-servidor-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a>
+</p>
+
 # Mogub — tu estudio de IA local
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
@@ -28,8 +34,23 @@
 ## Empezar en 3 pasos
 
 1. Abre PowerShell y pega `irm https://mogub.app/instalar.ps1 | iex`.
-2. Mogub arranca solo y se abre en tu navegador.
+2. Mogub arranca y se abre solo.
 3. El doctor `>_` instala lo que falte. ¡A crear!
+
+## Conectar por MCP
+
+Usa tu Mogub desde Claude, Cursor o cualquier cliente MCP con el conector [`@mogub/mcp`](https://www.npmjs.com/package/@mogub/mcp) (Node 18 o superior):
+
+```json
+{
+  "mcpServers": {
+    "mogub": { "command": "npx", "args": ["-y", "@mogub/mcp"] }
+  }
+}
+```
+
+Herramientas: `listar_modelos`, `chatear`, `generar_imagen`, `buscar_web` y `transcribir`.
+Mogub tiene que estar abierto. La API y el conector MCP son parte del plan **Pro**.
 
 ## Planes
 
