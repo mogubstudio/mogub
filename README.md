@@ -6,7 +6,7 @@
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
 
-👉 **[Descargar Mogub gratis](https://mogub.app/central/descargar)** · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
+👉 **[Avísame cuando salga](https://mogub.app/proximamente)** · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
 
 ## Qué puedes hacer
 
@@ -23,7 +23,7 @@
 
 ## Empezar en 3 pasos
 
-1. [Descarga Mogub](https://mogub.app/central/descargar) y descomprímelo.
+1. [Apúntate](https://mogub.app/proximamente): la versión instalable llega muy pronto.
 2. Doble clic en `MOGUB.bat`: se abre en tu navegador.
 3. El doctor `>_` instala lo que falte. ¡A crear!
 
