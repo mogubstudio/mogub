@@ -1,5 +1,7 @@
 <p align="center"><img src="portada.png" alt="Mogub · Toda tu IA, en tu equipo" width="820"></p>
 
+<p align="center"><img src="orbe.webp" width="160" alt="Orbe de Mogub"></p>
+
 # Mogub — tu estudio de IA local
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
