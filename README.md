@@ -1,0 +1,34 @@
+<p align="center"><img src="portada.png" alt="MOGUB · Toda tu IA, en tu equipo" width="820"></p>
+
+# MOGUB — tu estudio de IA local
+
+**Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
+
+👉 **[Descargar MOGUB gratis](https://mogub.app/central/descargar)** · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
+
+## Qué puedes hacer
+
+| | |
+|---|---|
+| 🌐 Webs y programas | Describe lo que quieres y obtén una web lista o un programa funcionando con vista previa |
+| 🎨 Imagen | Crear, editar con instrucciones, quitar fondos y partir de un boceto |
+| 🎬 Vídeo y 3D | Anima imágenes y convierte una foto en un modelo 3D |
+| 🎙️ Voz | Conversación en tiempo real con el orbe, en español |
+| 🔎 Búsqueda | Pregunta a la web y recibe una respuesta con fuentes |
+| 📚 Documentos | Pregunta a tus PDF, Word y notas |
+| 🧠 Entrenar | Ajusta tu propio modelo con tus datos |
+| 🔌 Conectar | API compatible con OpenAI y servidor MCP (Claude, Cursor…) |
+
+## Empezar en 3 pasos
+
+1. [Descarga MOGUB](https://mogub.app/central/descargar) y descomprímelo.
+2. Doble clic en `MOGUB.bat`: se abre en tu navegador.
+3. El doctor `>_` instala lo que falte. ¡A crear!
+
+## Planes
+
+**Gratis** para siempre · **Pro** 9 €/mes · **Estudio** 29 €/mes — [ver planes](https://mogub.app/#planes)
+
+---
+
+<sub>MOGUB es software propietario: © 2026 MOGUB, todos los derechos reservados. Este repositorio solo contiene información pública del producto; el código fuente no es público.</sub>
