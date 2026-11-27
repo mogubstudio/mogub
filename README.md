@@ -1,10 +1,10 @@
-<p align="center"><img src="portada.png" alt="MOGUB · Toda tu IA, en tu equipo" width="820"></p>
+<p align="center"><img src="portada.png" alt="Mogub · Toda tu IA, en tu equipo" width="820"></p>
 
-# MOGUB — tu estudio de IA local
+# Mogub — tu estudio de IA local
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
 
-👉 **[Descargar MOGUB gratis](https://mogub.app/central/descargar)** · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
+👉 **[Descargar Mogub gratis](https://mogub.app/central/descargar)** · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
 
 ## Qué puedes hacer
 
@@ -21,7 +21,7 @@
 
 ## Empezar en 3 pasos
 
-1. [Descarga MOGUB](https://mogub.app/central/descargar) y descomprímelo.
+1. [Descarga Mogub](https://mogub.app/central/descargar) y descomprímelo.
 2. Doble clic en `MOGUB.bat`: se abre en tu navegador.
 3. El doctor `>_` instala lo que falte. ¡A crear!
 
@@ -31,4 +31,4 @@
 
 ---
 
-<sub>MOGUB es software propietario: © 2026 MOGUB, todos los derechos reservados. Este repositorio solo contiene información pública del producto; el código fuente no es público.</sub>
+<sub>Mogub es software propietario: © 2026 Mogub, todos los derechos reservados. Este repositorio solo contiene información pública del producto; el código fuente no es público.</sub>
