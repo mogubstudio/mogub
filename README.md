@@ -59,12 +59,12 @@ Lleva el orbe de Mogub a **tu propio proyecto**: lo pulsas en tu web mientras la
 Claude Code y Claude modifica ese proyecto. Captura de pantalla, errores de consola y acciones rápidas incluidas.
 
 ```
-git clone https://github.com/mogubstudio/mogub-skill
-cd mogub-skill && python instalar.py
+/plugin marketplace add mogubstudio/mogub-skill
+/plugin install mogub@mogub
 ```
 
 Después, en la carpeta de tu proyecto, pídele a Claude Code: «instala mogub aquí».
-La skill es gratis, pero Claude Code necesita un plan de pago de Claude (Pro o Max) o una clave de API de Anthropic: con la cuenta gratuita de Claude no se puede iniciar sesión en Claude Code. Más detalles en [mogub-skill](https://github.com/mogubstudio/mogub-skill).
+La skill es gratis, pero [Claude Code](https://code.claude.com/docs/es/quickstart) necesita un plan de pago de Claude (Pro o Max) o una clave de API de Anthropic: con la cuenta gratuita de Claude no se puede iniciar sesión en Claude Code. Más detalles en [mogub-skill](https://github.com/mogubstudio/mogub-skill).
 
 ## Planes
 
