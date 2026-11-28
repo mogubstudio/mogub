@@ -10,6 +10,7 @@
   <a href="https://mogub.app/instalar"><img alt="Instalar gratis" src="https://img.shields.io/badge/Instalar-gratis-8b6cff?style=for-the-badge"></a>
   <a href="https://www.npmjs.com/package/@mogub/mcp"><img alt="npm @mogub/mcp" src="https://img.shields.io/npm/v/%40mogub%2Fmcp?style=for-the-badge&logo=npm&label=npm&color=cb3837"></a>
   <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="Servidor MCP" src="https://img.shields.io/badge/MCP-servidor-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a>
+  <a href="https://github.com/mogubstudio/mogub-skill"><img alt="Skill para Claude Code" src="https://img.shields.io/badge/Skill-Claude_Code-d97757?style=for-the-badge&logo=claude&logoColor=white"></a>
 </p>
 
 # Mogub — tu estudio de IA local
@@ -51,6 +52,19 @@ Usa tu Mogub desde Claude, Cursor o cualquier cliente MCP con el conector [`@mog
 
 Herramientas: `listar_modelos`, `chatear`, `generar_imagen`, `buscar_web` y `transcribir`.
 Mogub tiene que estar abierto. La API y el conector MCP son parte del plan **Pro**.
+
+## Skill para Claude Code
+
+Lleva el orbe de Mogub a **tu propio proyecto**: lo pulsas en tu web mientras la desarrollas, le pides cosas a
+Claude Code y Claude modifica ese proyecto. Captura de pantalla, errores de consola y acciones rápidas incluidas.
+
+```
+git clone https://github.com/mogubstudio/mogub-skill
+cd mogub-skill && python instalar.py
+```
+
+Después, en la carpeta de tu proyecto, pídele a Claude Code: «instala mogub aquí».
+La skill es gratis, pero Claude Code necesita un plan de pago de Claude (Pro o Max) o una clave de API de Anthropic: con la cuenta gratuita de Claude no se puede iniciar sesión en Claude Code. Más detalles en [mogub-skill](https://github.com/mogubstudio/mogub-skill).
 
 ## Planes
 
