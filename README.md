@@ -49,7 +49,8 @@ Usa tu Mogub desde Claude, Cursor o cualquier cliente MCP con el conector [`@mog
 }
 ```
 
-Herramientas: `listar_modelos`, `chatear`, `generar_imagen`, `buscar_web` y `transcribir`.
+Herramientas: `listar_modelos`, `chatear`, `generar_imagen`, `buscar_web`, `transcribir`, `listar_mogubs` y `pedir_mogub`
+(un encargo de texto a un Mogub, que lo piensa tu Claude o tu modelo local; no lee archivos ni publica nada).
 Mogub tiene que estar abierto. La API y el conector MCP son parte del plan **Pro**.
 
 ## Mogubs para tus proyectos
