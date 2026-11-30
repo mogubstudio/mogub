@@ -27,6 +27,7 @@
 | 🎬 Vídeo y 3D | Anima imágenes y convierte una foto en un modelo 3D |
 | 🎙️ Voz | Conversación en tiempo real con el orbe, en español |
 | 🔎 Búsqueda | Pregunta a la web y recibe una respuesta con fuentes |
+| 🫧 Brainmap | Tu segundo cerebro: pregunta a lo que has guardado y mira de dónde sale |
 | 📚 Documentos | Pregunta a tus PDF, Word y notas |
 | 🧠 Entrenar | Ajusta tu propio modelo con tus datos |
 | 🔌 Conectar | API compatible con OpenAI y servidor MCP (Claude, Cursor…) |
@@ -36,6 +37,18 @@
 1. Abre PowerShell y pega `irm https://mogub.app/instalar.ps1 | iex`.
 2. Mogub arranca y se abre solo.
 3. El doctor `>_` instala lo que falte. ¡A crear!
+
+## Los Mogubs
+
+Cada apartado tiene un Mogub que lo lleva, y en el taller hay más: **Papelito** (notas que se comparten por enlace),
+**Blob** (guarda y encuentra lo que le eches), **Timbre** (diseña voces nuevas a partir de una descripción) y otros.
+[Verlos todos](https://mogub.app/mogubs/)
+
+## Ópalo, en tu navegador
+
+La [extensión para Chrome y Edge](https://mogub.app/descargas/mogubs-extension.zip) pone a **Ópalo** en las páginas que
+visitas: resume, explica y hace contigo los pasos, con tu permiso. Los demás Mogubs también se abren desde cualquier web.
+Se descomprime y se carga con «Cargar descomprimida».
 
 ## Conectar por MCP
 
@@ -61,7 +74,7 @@ con un plan de pago de Claude (Pro o Max) o una clave de API.
 
 ## Planes
 
-**Gratis** para siempre · **Pro** 9 €/mes · **Estudio** 29 €/mes — [ver planes](https://mogub.app/#planes)
+**Gratis** para siempre · **Pro** 9 €/mes, IVA incluido, para tres equipos — [ver qué incluye cada uno](https://mogub.app/planes)
 
 ---
 
