@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-oscuro.webp">
-    <source media="(prefers-color-scheme: light)" srcset="banner-claro.webp">
-    <img src="banner-oscuro.webp" width="720" alt="MOGUB · Toda tu IA, en tu equipo.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mogubstudio/mogub/main/banner-oscuro.webp">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mogubstudio/mogub/main/banner-claro.webp">
+    <img src="https://raw.githubusercontent.com/mogubstudio/mogub/main/banner-oscuro.webp" width="720" alt="MOGUB · Toda tu IA, en tu equipo.">
   </picture>
 </p>
 
