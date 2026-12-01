@@ -72,6 +72,10 @@ Jaspe te acompaña dentro de tu propia web mientras la desarrollas: le pides cam
 proyecto. Se añade desde la app: **Mogubs → Añadir a un proyecto**. Necesita [Claude Code](https://code.claude.com/docs/es/quickstart)
 con un plan de pago de Claude (Pro o Max) o una clave de API.
 
+## Comunidad
+
+Únete al [Discord de Mogub](https://discord.gg/Dn2uQ8taaf): ayuda, ideas, creaciones y un juego para coleccionar a los Mogubs.
+
 ## Planes
 
 **Gratis** para siempre · **Pro** 9 €/mes, IVA incluido, para tres equipos — [ver qué incluye cada uno](https://mogub.app/planes)
