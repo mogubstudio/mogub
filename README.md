@@ -12,11 +12,29 @@
   <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="Servidor MCP" src="https://img.shields.io/badge/MCP-servidor-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a>
 </p>
 
-# Mogub — tu estudio de IA local
+<h1 align="center">The Hackable OS</h1>
+
+<p align="center"><b>Un sistema operativo de Mogubs que vive en tu equipo y se deja trastear.</b><br>
+Tus modelos, tus reglas: ábrelo, pregúntale, conéctalo, entrénalo. Lo tuyo se queda en casa.</p>
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
 
 👉 **[Instalar Mogub gratis](https://mogub.app/instalar)** — un comando en PowerShell · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
+
+## Hecho para trastear
+
+| | |
+|---|---|
+| 🫧 **Un escritorio propio** | Se instala con un comando, deja un orbe en tu pantalla y al entrar tienes ventanas, dock y programas |
+| ⌨️ **Terminal y Ejecutar** | Mogub CLI dentro del escritorio y `Win+R` para abrir cualquier cosa por su nombre |
+| 🧩 **Los modelos que quieras** | Detecta e instala de Ollama, LM Studio y Hugging Face. Cámbialos cuando te apetezca |
+| 🔌 **Conéctalo a lo tuyo** (Pro) | API compatible con OpenAI y servidor MCP para Claude, Cursor y compañía |
+| 🧠 **Entrénalo** (Pro) | Ajusta un modelo con tus propios datos |
+| ✳️ **Métete en tus proyectos** | Jaspe, Walktra y Hyperlapse se añaden como skills de Claude Code (Claude va con tu cuenta) |
+| 🌐 **Sal al navegador** | Ópalo te acompaña en cada página, con tu permiso |
+
+<sub>Mogub funciona sobre Windows 10 y 11: no sustituye a tu sistema, monta el suyo encima. «Hackable» por lo que puedes
+hacer con él; no es código abierto.</sub>
 
 ## Qué puedes hacer
 
@@ -35,7 +53,7 @@
 ## Empezar en 3 pasos
 
 1. Abre PowerShell y pega `irm https://mogub.app/instalar.ps1 | iex`.
-2. Mogub arranca y se abre solo.
+2. Aparece el orbe de Mogub en tu pantalla: dos pulsaciones y estás dentro.
 3. El doctor `>_` instala lo que falte. ¡A crear!
 
 ## Los Mogubs
@@ -78,7 +96,7 @@ con un plan de pago de Claude (Pro o Max) o una clave de API.
 
 ## Planes
 
-**Gratis** para siempre · **Pro** 9 €/mes, IVA incluido, para tres equipos — [ver qué incluye cada uno](https://mogub.app/planes)
+**Gratis** para siempre · **Pro** 29,99 €/mes, IVA incluido, para tres equipos — [ver qué incluye cada uno](https://mogub.app/planes)
 
 ---
 
