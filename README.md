@@ -12,16 +12,16 @@
   <a href="https://github.com/mogubstudio/mogub#conectar-por-mcp"><img alt="Servidor MCP" src="https://img.shields.io/badge/MCP-servidor-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"></a>
 </p>
 
-<h1 align="center">The Hackable OS</h1>
+<h1 align="center">Tu estudio de IA, en tu equipo</h1>
 
-<p align="center"><b>Un sistema operativo de Mogubs que vive en tu equipo y se deja trastear.</b><br>
+<p align="center"><b>Un estudio de IA local para Windows, con su propio escritorio y un Mogub para cada cosa.</b><br>
 Tus modelos, tus reglas: ábrelo, pregúntale, conéctalo, entrénalo. Lo tuyo se queda en casa.</p>
 
 **Gratis para empezar · Windows 10/11 · Recomendado: gráfica NVIDIA RTX**
 
 👉 **[Instalar Mogub gratis](https://mogub.app/instalar)** — un comando en PowerShell · [mogub.app](https://mogub.app) · [Documentación](https://mogub.app/docs/)
 
-## Hecho para trastear
+## Todo a tu manera
 
 | | |
 |---|---|
@@ -33,8 +33,7 @@ Tus modelos, tus reglas: ábrelo, pregúntale, conéctalo, entrénalo. Lo tuyo s
 | ✳️ **Métete en tus proyectos** | Jaspe, Walktra y Hyperlapse se añaden como skills de Claude Code (Claude va con tu cuenta) |
 | 🌐 **Sal al navegador** | Ópalo te acompaña en cada página, con tu permiso |
 
-<sub>Mogub funciona sobre Windows 10 y 11: no sustituye a tu sistema, monta el suyo encima. «Hackable» por lo que puedes
-hacer con él; no es código abierto.</sub>
+<sub>Mogub funciona sobre Windows 10 y 11: no sustituye a tu sistema, monta su escritorio encima.</sub>
 
 ## Qué puedes hacer
 
